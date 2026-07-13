@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work With Us | TX Top House Cleaning</title>
+    <meta
+      name="description"
+      content="Join the TX Top House Cleaning team. Apply today for a rewarding career in premium residential cleaning."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container topbar">
+        <a class="brand" href="index.html" data-i18n="brand">TX Top House Cleaning</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+          <a href="index.html#services" data-i18n="nav-services">Services</a>
+          <a href="index.html#faq" data-i18n="nav-faq">FAQs</a>
+          <a href="index.html#reviews" data-i18n="nav-reviews">Reviews</a>
+          <a href="careers.html" data-i18n="nav-careers">Work With Us</a>
+          <a href="index.html#contact" data-i18n="nav-contact">Contact</a>
+        </nav>
+        <button class="lang-toggle" type="button" aria-label="Switch language" id="lang-toggle">
+          <span data-i18n="lang-switch">ES</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="careers-page container" aria-labelledby="careers-title">
+        <div class="careers-card">
+          <div class="careers-intro">
+            <span class="eyebrow" data-i18n="careers-badge">Work With Us</span>
+            <h1 id="careers-title" data-i18n="careers-title">Join Our Team</h1>
+            <p data-i18n="careers-text">
+              Bring your care, reliability, and attention to detail to a team that values excellence and client experience.
+            </p>
+            <p data-i18n="careers-intro" style="margin-top: 0.75rem;">
+              We’re always looking for dependable professionals who want to grow with a premium local cleaning company.
+            </p>
+          </div>
+
+          <form class="work-form">
+            <label>
+              <span data-i18n="work-name">Full Name</span>
+              <input type="text" name="work-name" placeholder="Taylor Smith" data-i18n-placeholder="work-name-placeholder" />
+            </label>
+            <label>
+              <span data-i18n="work-phone">Phone Number</span>
+              <input type="tel" name="work-phone" placeholder="(512) 555-0194" data-i18n-placeholder="work-phone-placeholder" />
+            </label>
+            <label>
+              <span data-i18n="work-email">Email</span>
+              <input type="email" name="work-email" placeholder="taylor@email.com" data-i18n-placeholder="work-email-placeholder" />
+            </label>
+            <label>
+              <span data-i18n="work-experience-label">Years of Experience</span>
+              <select name="work-experience">
+                <option value="" data-i18n="work-experience-placeholder">Select experience</option>
+                <option value="entry" data-i18n="work-experience-entry">Entry Level</option>
+                <option value="1-2" data-i18n="work-experience-mid">1-2 Years</option>
+                <option value="3+" data-i18n="work-experience-senior">3+ Years</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="work-message">Brief Message</span>
+              <textarea name="work-message" rows="4" placeholder="Tell us about your experience and availability." data-i18n-placeholder="work-message-placeholder"></textarea>
+            </label>
+            <button class="btn btn-primary btn-full" type="submit" data-i18n="work-submit">Submit Application</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <p data-i18n="footer-text">TX Top House Cleaning • info@txtophousecleaning.com • (512) 555-0194</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

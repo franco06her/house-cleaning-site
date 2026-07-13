@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BrightHome Cleaning</title>
+    <title>TX Top House Cleaning</title>
     <meta
       name="description"
-      content="Premium residential house cleaning with dependable, detail-focused service."
+      content="Licensed, bonded, and insured house cleaning in Dripping Springs, Austin, Oak Hill, and Belterra."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,76 +19,125 @@
   <body>
     <header class="site-header">
       <div class="container topbar">
-        <a class="brand" href="#">BrightHome</a>
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="#services">Services</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
+        <a class="brand" href="#" data-i18n="brand">TX Top House Cleaning</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+          <a href="#services" data-i18n="nav-services">Services</a>
+          <a href="#faq" data-i18n="nav-faq">FAQs</a>
+          <a href="#reviews" data-i18n="nav-reviews">Reviews</a>
+          <a href="careers.html" data-i18n="nav-careers">Work With Us</a>
+          <a href="#contact" data-i18n="nav-contact">Contact</a>
         </nav>
+        <button class="lang-toggle" type="button" aria-label="Switch language" id="lang-toggle">
+          <span data-i18n="lang-switch">ES</span>
+        </button>
       </div>
     </header>
 
     <main>
-      <section class="hero container" id="top">
-        <div class="hero-content">
-          <span class="eyebrow">Premium Residential Cleaning</span>
-          <h1>Come Home to a Spotless House</h1>
-          <p>
-            Enjoy a fresh, beautifully maintained home with reliable cleaning professionals
-            who bring care, consistency, and attention to every detail.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Get a Free Quote</a>
-            <a class="btn btn-secondary" href="#services">Explore Services</a>
+      <section class="hero-section" style="position: relative; width: 100%; height: 75vh; overflow: hidden; background-color: transparent !important;">
+        <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; display: block !important;" aria-hidden="true">
+          <source src="hero-bg.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-content-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.5) !important; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; z-index: 2;">
+          <span class="badge" style="background: rgba(255,255,255,0.1); color: #fff; padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;">LICENSED, BONDED, &amp; INSURED</span>
+          <h1 style="color: #ffffff; font-size: 3rem; font-weight: 700; margin-bottom: 24px;">TX Top House Cleaning</h1>
+          <div class="hero-buttons" style="display: flex; gap: 16px;">
+            <a href="#quote" class="btn-primary" style="background-color: #0EA5E9; color: #fff; padding: 12px 24px; border-radius: 30px; font-weight: 600; text-decoration: none;">Get a Free Quote</a>
+            <a href="#services" class="btn-secondary" style="background-color: #0D9488; color: #0F172A; padding: 12px 24px; border-radius: 30px; font-weight: 600; text-decoration: none; box-shadow: 0 0 15px rgba(13, 148, 136, 0.4);">Explore Services</a>
           </div>
-          <ul class="hero-highlights" aria-label="Highlights">
-            <li>Trusted & insured</li>
-            <li>Eco-conscious products</li>
-            <li>Flexible scheduling</li>
-          </ul>
         </div>
+      </section>
 
-        <aside class="hero-card" aria-label="Why choose BrightHome">
-          <h2>Why homeowners love us</h2>
-          <ul>
-            <li>Meticulous attention to kitchens, bathrooms, and living spaces</li>
-            <li>Recurring plans designed around your routine</li>
-            <li>Friendly, polished service with a calm, welcoming touch</li>
-          </ul>
-        </aside>
+      <section class="intro-section" aria-labelledby="intro-title">
+        <div class="container intro-content">
+          <h2 id="intro-title" data-i18n="intro-title">Fresh, dependable cleaning for homes across Central Texas</h2>
+          <p data-i18n="intro-text">
+            TX Top House Cleaning provides premium residential cleaning for families in Dripping
+            Springs, Austin, Oak Hill, and Belterra with careful attention to detail and a
+            24-hour satisfaction guarantee.
+          </p>
+        </div>
+      </section>
+
+      <section class="about-section" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-visual">
+            <img
+              class="about-image"
+              src="https://lh3.googleusercontent.com/d/1g6Hw_HOn3iU48bX5wXwA06gM0ZgO3T-y"
+              alt="Spotless modern living space with bright natural light"
+            />
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow" data-i18n="about-badge">About Us</span>
+            <h2 id="about-title" data-i18n="about-title">Who We Are</h2>
+            <p data-i18n="about-text-1">
+              At TX Top House Cleaning, we believe a clean home is a happy, healthy sanctuary.
+              Founded with a commitment to serving our Central Texas community, we’ve built our
+              reputation on reliability, flawless attention to detail, and absolute integrity.
+            </p>
+            <p data-i18n="about-text-2">
+              Whether we are servicing homes in Dripping Springs, Austin, Oak Hill, or Belterra,
+              our professional team treats every space as if it were our own. We use premium,
+              eco-friendly products and stand firmly behind our 24-hour satisfaction guarantee to
+              ensure your peace of mind.
+            </p>
+            <a class="about-link" href="#faq" data-i18n="about-link">Learn More About Our Standards</a>
+          </div>
+        </div>
       </section>
 
       <section class="services container" id="services">
         <div class="section-heading">
-          <span class="eyebrow">Our Services</span>
-          <h2>Cleaning tailored to your home and schedule</h2>
+          <span class="eyebrow" data-i18n="services-badge">Our Services</span>
+          <h2 data-i18n="services-title">Flexible cleaning plans for busy homes and families</h2>
         </div>
 
         <div class="service-grid">
           <article class="service-card">
+            <div class="service-image-wrap">
+              <img src="images/deep-clean.jpg" alt="Deep cleaning of a bright kitchen and living room" />
+            </div>
             <div class="service-icon">✨</div>
-            <h3>Deep Cleaning</h3>
-            <p>
-              A thorough reset for every room, from baseboards to cabinets, leaving your home
-              feeling truly refreshed.
+            <h3 data-i18n="service-deep-title">Deep Cleaning</h3>
+            <p data-i18n="service-deep-text">
+              A detailed top-to-bottom clean for kitchens, bathrooms, baseboards, cabinets, and
+              every room that needs a fresh start.
             </p>
           </article>
 
           <article class="service-card">
+            <div class="service-image-wrap">
+              <img src="images/routine-clean.jpg" alt="Routine cleaning of a tidy modern home" />
+            </div>
             <div class="service-icon">🧼</div>
-            <h3>Routine / Recurring</h3>
-            <p>
-              Maintain a consistently beautiful home with weekly, biweekly, or monthly visits
-              that fit your lifestyle.
+            <h3 data-i18n="service-routine-title">Routine / Recurring</h3>
+            <p data-i18n="service-routine-text">
+              Keep your home consistently comfortable with weekly, biweekly, or monthly visits
+              designed around your routine.
             </p>
           </article>
 
           <article class="service-card">
+            <div class="service-image-wrap">
+              <img src="images/move-clean.jpg" alt="Move-in and move-out cleaning in a modern home" />
+            </div>
             <div class="service-icon">🏡</div>
-            <h3>Move-In / Move-Out</h3>
-            <p>
-              Stress-free transition cleaning for new beginnings, ensuring properties are ready
-              for the next step.
+            <h3 data-i18n="service-move-title">Move-In / Move-Out</h3>
+            <p data-i18n="service-move-text">
+              Make your transition easier with move-in or move-out cleaning that leaves properties
+              ready for the next chapter.
             </p>
           </article>
         </div>
@@ -97,21 +146,179 @@
       <section class="about container" id="about">
         <div class="about-card">
           <div>
-            <h2>Fresh spaces, calm living</h2>
-            <p>
-              We bring a polished, premium experience to every visit so you can enjoy more time
-              relaxing at home and less time worrying about chores.
+            <h2 data-i18n="about-cta-title">Reliable service for homes that deserve a fresh start</h2>
+            <p data-i18n="about-cta-text">
+              From routine upkeep to deeper seasonal resets, our team delivers trusted care with
+              eco-friendly products and a satisfaction-first approach.
             </p>
           </div>
-          <a class="btn btn-secondary" href="#contact">Book Your Visit</a>
+          <a class="btn btn-secondary quote-open" href="#" data-modal-open data-i18n="about-cta-button">
+            Get a Free Quote
+          </a>
         </div>
+      </section>
+
+      <section class="details container" aria-label="Service areas and hours">
+        <div class="detail-card">
+          <h2 data-i18n="details-title">Serving our local Texas communities</h2>
+          <p><strong data-i18n="details-areas-label">Service Areas:</strong> <span data-i18n="details-areas">Dripping Springs, Austin, Oak Hill, and Belterra</span></p>
+          <p><strong data-i18n="details-hours-label">Business Hours:</strong> <span data-i18n="details-hours">Monday – Friday, 8:00 AM – 5:00 PM</span></p>
+        </div>
+      </section>
+
+      <section class="faq-section container" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="faq-badge">Frequently Asked Questions</span>
+          <h2 id="faq-title" data-i18n="faq-title">Everything you need to know before booking</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span data-i18n="faq-q1">Do I need to be home for the cleaning?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq-a1">
+                Not necessarily. Many of our clients provide access and return to a beautifully
+                cleaned home. We can also coordinate entry instructions for your convenience.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span data-i18n="faq-q2">What is included in a Deep Clean versus a Routine Clean?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq-a2">
+                A Deep Clean focuses on detailed tasks like cabinets, baseboards, appliances,
+                and hard-to-reach areas, while a Routine Clean covers the regular upkeep that
+                keeps your home consistently fresh.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span data-i18n="faq-q3">Are your cleaning supplies safe for pets and children?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq-a3">
+                Yes. We use eco-friendly and green cleaning solutions that are safe for Texas
+                homes, families, and pets while still delivering a high standard of cleanliness.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="reviews container" id="reviews" aria-labelledby="reviews-title">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="reviews-badge">Client Reviews</span>
+          <h2 id="reviews-title" data-i18n="reviews-title">What our clients say about their experience</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p data-i18n="review-1-text">
+              “TX Top House Cleaning made our Austin home feel fresh and calm again. Their team was
+              professional, thorough, and incredibly kind.”
+            </p>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true"></div>
+              <strong data-i18n="review-1-name">— Melissa, Austin</strong>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p data-i18n="review-2-text">
+              “The eco-friendly products were a huge plus for our family and pets. The detail in our
+              Dripping Springs home was outstanding.”
+            </p>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true"></div>
+              <strong data-i18n="review-2-name">— Jordan, Dripping Springs</strong>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p data-i18n="review-3-text">
+              “From the first quote to the final walkthrough, everything felt polished and stress-free.
+              We’ll definitely book again.”
+            </p>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true"></div>
+              <strong data-i18n="review-3-name">— Carla, Oak Hill</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-banner container" aria-label="Call to action">
+        <div class="cta-content">
+          <h2 data-i18n="cta-title">Ready for a spotless home?</h2>
+          <p data-i18n="cta-text">Let us bring the shine back to your space with dependable, eco-friendly care.</p>
+        </div>
+        <a class="btn btn-primary quote-open" href="#" data-modal-open data-i18n="cta-button">Get a Free Quote</a>
       </section>
     </main>
 
     <footer class="site-footer" id="contact">
       <div class="container">
-        <p>BrightHome Cleaning • hello@brighthome.com • (555) 014-2234</p>
+        <p data-i18n="footer-text">TX Top House Cleaning • info@txtophousecleaning.com • (512) 555-0194</p>
       </div>
     </footer>
+
+    <div class="modal-overlay" id="quote-modal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+        <button class="modal-close" type="button" aria-label="Close quote form">&times;</button>
+        <div class="modal-content">
+          <span class="eyebrow" data-i18n="modal-badge">Free Quote</span>
+          <h2 id="quote-modal-title" data-i18n="modal-title">Request your free quote</h2>
+          <p data-i18n="modal-text">Tell us about your home and we’ll follow up with a tailored estimate for your space.</p>
+          <form class="quote-form">
+            <label>
+              <span data-i18n="modal-name">Full Name</span>
+              <input type="text" name="name" placeholder="Taylor Smith" required />
+            </label>
+            <label>
+              <span data-i18n="modal-email">Email</span>
+              <input type="email" name="email" placeholder="taylor@email.com" required />
+            </label>
+            <label>
+              <span data-i18n="modal-phone">Phone Number</span>
+              <input type="tel" name="phone" placeholder="(512) 555-0194" required />
+            </label>
+            <label>
+              <span data-i18n="modal-service">Service Needed</span>
+              <select name="service" required>
+                <option value="" data-i18n="modal-service-select">Select a service</option>
+                <option data-i18n="modal-service-deep">Deep Cleaning</option>
+                <option data-i18n="modal-service-routine">Routine</option>
+                <option data-i18n="modal-service-move">Move-In/Out</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="modal-home-size">Home Size</span>
+              <select name="home-size" required>
+                <option value="" data-i18n="modal-home-size-select">Choose size</option>
+                <option data-i18n="modal-home-size-small">&lt; 1500 sq ft</option>
+                <option data-i18n="modal-home-size-medium">1500-2500 sq ft</option>
+                <option data-i18n="modal-home-size-large">2500+ sq ft</option>
+              </select>
+            </label>
+            <button class="btn btn-primary btn-full" type="submit" data-i18n="modal-submit">Request Free Quote</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
